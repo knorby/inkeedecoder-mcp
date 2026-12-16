@@ -19,8 +19,7 @@ import { readConfig } from "../config.js";
  */
 
 export type ClientResult =
-  | { ok: true; client: InkeedecoderClient }
-  | { ok: false; error: string };
+  { ok: true; client: InkeedecoderClient } | { ok: false; error: string };
 
 let cached: { key: string; result: ClientResult } | undefined;
 
