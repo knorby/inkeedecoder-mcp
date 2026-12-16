@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3
+
+### Patch Changes
+
+- Update `@knorby/inkeedecoder-client` to `0.3.1` and refresh dependencies to resolve npm audit advisories. Update Biome formatting/schema for `2.6.11` and refresh CI action pins and pre-commit hooks.
+
 ## 0.2.2
 
 ### Patch Changes

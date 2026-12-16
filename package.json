@@ -1,7 +1,7 @@
 {
   "name": "@knorby/inkeedecoder-mcp",
   "mcpName": "io.github.knorby/inkeedecoder-mcp",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "MCP server for INKEEDecoder (formerly INCIDecoder) cosmetic ingredient and product data — search products and ingredients, read ingredient profiles, and resolve incidecoder.com links.",
   "license": "Apache-2.0",
   "type": "module",
@@ -70,24 +70,24 @@
     ]
   },
   "dependencies": {
-    "@knorby/inkeedecoder-client": "^0.3.0",
-    "@modelcontextprotocol/server": "^2.3.1",
+    "@knorby/inkeedecoder-client": "^0.3.1",
+    "@modelcontextprotocol/server": "^2.5.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.2",
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@modelcontextprotocol/client": "^2.3.1",
-    "@modelcontextprotocol/inspector": "^2.12.0",
-    "@types/node": "^26.6.5",
-    "@vitest/coverage-v8": "^5.0.5",
+    "@biomejs/biome": "^2.6.11",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@modelcontextprotocol/inspector": "^2.19.0",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.7.0",
     "tsup": "^9.0.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "publishConfig": {
     "access": "public",

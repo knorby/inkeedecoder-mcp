@@ -25,10 +25,7 @@ import { ALLOWED_HOSTS } from "../constants.js";
 
 /** Entity types as they appear in inkeedecoder.com URL paths. */
 export type EntityType =
-  | "products"
-  | "ingredients"
-  | "brands"
-  | "ingredient-functions";
+  "products" | "ingredients" | "brands" | "ingredient-functions";
 
 /** Tool that reads each entity type — used to point callers at the right one. */
 const TOOL_FOR_TYPE: Record<EntityType, string> = {
@@ -55,8 +52,7 @@ const EXAMPLE: Record<EntityType, string> = {
 };
 
 export type ResolvedId =
-  | { ok: true; path: string; slug: string }
-  | { ok: false; error: string };
+  { ok: true; path: string; slug: string } | { ok: false; error: string };
 
 const ALLOWED = new Set<string>(ALLOWED_HOSTS);
 
